@@ -1,0 +1,229 @@
+{
+  "offset_s": -2.084240020191605,
+  "offset_se_s": 0.001386613610887372,
+  "tref_b_s": 13.322782346862102,
+  "drift": 8.09310405645845e-05,
+  "drift_se": 4.487212887615555e-05,
+  "drift_ppm": 80.9310405645845,
+  "drift_ms_per_min": 4.85586243387507,
+  "readout_estimated": false,
+  "readout_a_s": null,
+  "readout_b_s": null,
+  "readout_se_s": null,
+  "readout_informed": false,
+  "n_flash_pairs": 0,
+  "n_events_a": 20,
+  "n_events_b": 19,
+  "n_matched": 14,
+  "n_clusters": 4,
+  "unmatched_a": 6,
+  "unmatched_b": 5,
+  "n_inliers": 14,
+  "chi2_dof": 3.079086102366956,
+  "residual_rms_ms": 4.199391844967459,
+  "residual_mad_ms": 2.8233658327870668,
+  "residual_max_ms": 8.769790065807914,
+  "excess_jitter_ms": 2.816021796012371,
+  "coarse": {
+    "offset": -2.0824117953039165,
+    "votes": 14,
+    "runner_up": 4
+  },
+  "split_half_offset_diff_ms": 7.153374236919863,
+  "pairs": [
+    {
+      "ta": 0.3534047371919063,
+      "tb": 2.434769949605693,
+      "kind": "bounce",
+      "res_ms": 3.755985950808949,
+      "z": 1.2332751953417262,
+      "inlier": true
+    },
+    {
+      "ta": 1.6620657537191688,
+      "tb": 3.749328156871678,
+      "kind": "bounce",
+      "res_ms": -2.2475933515111457,
+      "z": -0.6280439938938334,
+      "inlier": true
+    },
+    {
+      "ta": 5.030806001171846,
+      "tb": 7.114941702565922,
+      "kind": "bounce",
+      "res_ms": 0.606725800531116,
+      "z": 0.200203498134487,
+      "inlier": true
+    },
+    {
+      "ta": 5.511410323354603,
+      "tb": 7.589427886466211,
+      "kind": "bounce",
+      "res_ms": 6.686463422402422,
+      "z": 3.3486683663176975,
+      "inlier": true
+    },
+    {
+      "ta": 9.13397969766518,
+      "tb": 11.217099899766083,
+      "kind": "bounce",
+      "res_ms": 1.2902331622450802,
+      "z": 0.35721632215229104,
+      "inlier": true
+    },
+    {
+      "ta": 10.546651745018412,
+      "tb": 12.629682120604349,
+      "kind": "bounce",
+      "res_ms": 1.2657379281950654,
+      "z": 0.3854551120908246,
+      "inlier": true
+    },
+    {
+      "ta": 11.237860262009065,
+      "tb": 13.322782346862102,
+      "kind": "bounce",
+      "res_ms": -0.682064661432058,
+      "z": -0.41465529104696086,
+      "inlier": true
+    },
+    {
+      "ta": 11.441792353579002,
+      "tb": 13.533366104324754,
+      "kind": "bounce",
+      "res_ms": -7.350773316764592,
+      "z": -3.878311051786256,
+      "inlier": true
+    },
+    {
+      "ta": 11.598791092164875,
+      "tb": 13.686380630653746,
+      "kind": "bounce",
+      "res_ms": -3.378944684720331,
+      "z": -0.795299103740106,
+      "inlier": true
+    },
+    {
+      "ta": 57.027201100435505,
+      "tb": 59.10187750732903,
+      "kind": "bounce",
+      "res_ms": 5.858663490640126,
+      "z": 1.8067742745222526,
+      "inlier": true
+    },
+    {
+      "ta": 57.70829140819487,
+      "tb": 59.790084623216764,
+      "kind": "bounce",
+      "res_ms": -1.313841955745687,
+      "z": -0.7464436763831953,
+      "inlier": true
+    },
+    {
+      "ta": 58.17787064466307,
+      "tb": 60.258929128937766,
+      "kind": "bounce",
+      "res_ms": -0.6170552822593045,
+      "z": -0.2644152537109232,
+      "inlier": true
+    },
+    {
+      "ta": 58.55825992955832,
+      "tb": 60.62990154530127,
+      "kind": "bounce",
+      "res_ms": 8.769790065807914,
+      "z": 1.9271235598571044,
+      "inlier": true
+    },
+    {
+      "ta": 58.80339769513537,
+      "tb": 60.884148017290705,
+      "kind": "bounce",
+      "res_ms": -0.359492778114312,
+      "z": -0.2296028713919515,
+      "inlier": true
+    }
+  ],
+  "readout_bias_bound_ms": 13.351359796858642,
+  "offset_total_se_s": 0.007832132539371968,
+  "orientation_a": {
+    "gravity_axis": "+y",
+    "snr": 12.039758898964955,
+    "metadata_axis": "+y",
+    "used": "+y",
+    "agree": true
+  },
+  "orientation_b": {
+    "gravity_axis": "+y",
+    "snr": 11.302716937002623,
+    "metadata_axis": "+y",
+    "used": "+y",
+    "agree": true
+  },
+  "timing_a": {
+    "n_frames": 3891,
+    "time_base": 0.0016666666666666668,
+    "median_dt_ms": 16.66666666666572,
+    "dt_hist_ms": {
+      "16.67": 3849,
+      "18.33": 41
+    },
+    "gaps": 0,
+    "grid_snapped": false,
+    "index_fit_period_ms": 16.684168306155577,
+    "index_fit_resid_ms": [
+      0.48093057052037363,
+      0.8396304245612551
+    ],
+    "index_minimax_ms": 0.8372228705185707,
+    "half_period_ms": 8.33333333333286
+  },
+  "timing_b": {
+    "n_frames": 4416,
+    "time_base": 1.1111111111111112e-05,
+    "median_dt_ms": 16.66666666666572,
+    "dt_hist_ms": {
+      "16.67": 4415
+    },
+    "gaps": 0,
+    "grid_snapped": true,
+    "index_fit_period_ms": 16.666666666666682,
+    "index_fit_resid_ms": [
+      1.7761961687776284e-11,
+      5.6843418860808015e-11
+    ],
+    "index_minimax_ms": 0.0,
+    "half_period_ms": 8.33333333333286
+  },
+  "time_models": [
+    "pts",
+    "pts"
+  ],
+  "audio": null,
+  "meta_a": {
+    "path": "/mnt/user-data/uploads/ios.MOV",
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "time_base": 0.0016666666666666668,
+    "avg_fps": 59.64760621392794,
+    "rotation": 0.0,
+    "make": "Apple",
+    "model": "iPhone 15"
+  },
+  "meta_b": {
+    "path": "/mnt/user-data/uploads/android.mp4",
+    "codec": "hevc",
+    "width": 1920,
+    "height": 1080,
+    "time_base": 1.1111111111111112e-05,
+    "avg_fps": 60.0,
+    "rotation": 0.0,
+    "make": "",
+    "model": ""
+  },
+  "period_a_s": 0.01668429020904938,
+  "period_b_s": 0.01666666666666572,
+  "regularized_frac_a": 1.0,
+  "regularized_frac_b": 1.0
+}

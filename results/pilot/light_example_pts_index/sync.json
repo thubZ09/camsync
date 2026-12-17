@@ -1,0 +1,182 @@
+{
+  "offset_s": -5.268985116642592,
+  "offset_se_s": 0.0004964611582815998,
+  "tref_b_s": 19.122869814980138,
+  "drift": -0.0001793713973265688,
+  "drift_se": 6.677964054845792e-05,
+  "drift_ppm": -179.3713973265688,
+  "drift_ms_per_min": -10.76228383959413,
+  "readout_estimated": false,
+  "readout_a_s": null,
+  "readout_b_s": null,
+  "readout_se_s": null,
+  "readout_informed": false,
+  "n_flash_pairs": 0,
+  "n_events_a": 10,
+  "n_events_b": 15,
+  "n_matched": 8,
+  "n_clusters": 2,
+  "unmatched_a": 2,
+  "unmatched_b": 7,
+  "n_inliers": 8,
+  "chi2_dof": 1.393865646888924,
+  "residual_rms_ms": 1.1465745813765384,
+  "residual_mad_ms": 1.0696609514379691,
+  "residual_max_ms": 2.3928126682415396,
+  "excess_jitter_ms": 0.0,
+  "coarse": {
+    "offset": -5.268578093679221,
+    "votes": 8,
+    "runner_up": 3
+  },
+  "split_half_offset_diff_ms": -10.535712503184413,
+  "pairs": [
+    {
+      "ta": 4.805259478415233,
+      "tb": 10.072241394608929,
+      "kind": "bounce",
+      "res_ms": 0.37977658245136325,
+      "z": 1.023889921758144,
+      "inlier": true
+    },
+    {
+      "ta": 5.438241380836595,
+      "tb": 10.70577714885137,
+      "kind": "bounce",
+      "res_ms": -0.060437045133809875,
+      "z": -0.1508730847127668,
+      "inlier": true
+    },
+    {
+      "ta": 5.9565051566747345,
+      "tb": 11.224979376581278,
+      "kind": "bounce",
+      "res_ms": -0.9057589078187434,
+      "z": -0.867411504184747,
+      "inlier": true
+    },
+    {
+      "ta": 6.275186651940455,
+      "tb": 11.544528124765055,
+      "kind": "bounce",
+      "res_ms": -1.715693920399275,
+      "z": -2.019404988372174,
+      "inlier": true
+    },
+    {
+      "ta": 6.512087779814825,
+      "tb": 11.779536349629378,
+      "kind": "bounce",
+      "res_ms": 0.21936284332468858,
+      "z": 0.2239056483868094,
+      "inlier": true
+    },
+    {
+      "ta": 13.854187847528241,
+      "tb": 19.122869814980138,
+      "kind": "bounce",
+      "res_ms": 0.3031491906950734,
+      "z": 0.6741810729941815,
+      "inlier": true
+    },
+    {
+      "ta": 14.93334531492867,
+      "tb": 20.204917332614716,
+      "kind": "bounce",
+      "res_ms": -2.3928126682415396,
+      "z": -1.3569298997460855,
+      "inlier": true
+    },
+    {
+      "ta": 15.702680125628339,
+      "tb": 20.972857080847728,
+      "kind": "bounce",
+      "res_ms": -0.8600037758821344,
+      "z": -0.3402481237603061,
+      "inlier": true
+    }
+  ],
+  "readout_bias_bound_ms": 9.842776025682577,
+  "offset_total_se_s": 0.005704374372263173,
+  "orientation_a": {
+    "gravity_axis": "-y",
+    "snr": 13.12586843313237,
+    "metadata_axis": "-y",
+    "used": "-y",
+    "agree": true
+  },
+  "orientation_b": {
+    "gravity_axis": "+y",
+    "snr": 4.604544763105365,
+    "metadata_axis": "+y",
+    "used": "+y",
+    "agree": true
+  },
+  "timing_a": {
+    "n_frames": 1235,
+    "time_base": 0.0016666666666666668,
+    "median_dt_ms": 16.666666666666607,
+    "dt_hist_ms": {
+      "16.67": 1221,
+      "18.33": 13
+    },
+    "gaps": 0,
+    "grid_snapped": false,
+    "index_fit_period_ms": 16.684193973361232,
+    "index_fit_resid_ms": [
+      0.4813991946532759,
+      0.8503288856536173
+    ],
+    "index_minimax_ms": 0.8394543546685895,
+    "half_period_ms": 8.333333333333304
+  },
+  "timing_b": {
+    "n_frames": 2972,
+    "time_base": 1.1111111111111112e-05,
+    "median_dt_ms": 16.66666666666572,
+    "dt_hist_ms": {
+      "16.67": 2970,
+      "33.34": 1
+    },
+    "gaps": 1,
+    "grid_snapped": true,
+    "index_fit_period_ms": 16.670285362145396,
+    "index_fit_resid_ms": [
+      4.500612361923985,
+      10.573157139546652
+    ],
+    "index_minimax_ms": 8.33569146215611,
+    "half_period_ms": 8.33333333333286
+  },
+  "time_models": [
+    "pts",
+    "index"
+  ],
+  "audio": null,
+  "meta_a": {
+    "path": "/mnt/user-data/uploads/light_example_ios.MOV",
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "time_base": 0.0016666666666666668,
+    "avg_fps": 59.69670223862634,
+    "rotation": -180.0,
+    "make": "Apple",
+    "model": "iPhone 15"
+  },
+  "meta_b": {
+    "path": "/mnt/user-data/uploads/light_example_android.mp4",
+    "codec": "hevc",
+    "width": 1920,
+    "height": 1080,
+    "time_base": 1.1111111111111112e-05,
+    "avg_fps": 59.98006640547445,
+    "rotation": 0.0,
+    "make": "",
+    "model": ""
+  },
+  "period_a_s": 0.016684021572531904,
+  "period_b_s": 0.016673061520108945,
+  "regularized_frac_a": 1.0,
+  "regularized_frac_b": 1.0
+}

@@ -1,0 +1,11 @@
+[project]
+name = "camsync"
+version = "0.2.4"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "opencv-python-headless>=4.9", "av>=12", "matplotlib>=3.8"]
+[project.scripts]
+camsync = "camsync.cli:main"
+[tool.setuptools]
+packages = ["camsync"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
