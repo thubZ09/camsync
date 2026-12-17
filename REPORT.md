@@ -41,3 +41,4 @@ indoor is consistent with the daylight drift but too loose to pin it down by its
 - the absolute offset is ±6 ms until torch flashes measure each camera's readout time. In the simulator, flashes cut the offset error from 3 ms to 0.13 ms and recover each readout time to 0.18 ms.
 - bounce timing still has ~3 ms of scatter the model doesn't explain (χ²/dof 4.5). The error bars above are already inflated for it, and it's the next thing to fix.
 
+these overlays are in the results folder as well (https://drive.google.com/drive/folders/1nX1_FAA0t5MHuFYbYQBOeGbacS8bPqsx?usp=sharing)
